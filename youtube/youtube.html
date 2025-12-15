@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>YouTube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <style>
+    p {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+    }
+
+
+    /* HEADER */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    /* SEARCH BOX */
+    .search-container {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 600px;
+    }
+
+    /* INPUT */
+    .search-input {
+      flex: 1;
+      height: 40px;
+      padding: 0 16px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-right: none;
+      border-radius: 40px 0 0 40px;
+      outline: none;
+    }
+
+    /* SEARCH BUTTON */
+    .search-btn {
+      height: 40px;
+      width: 64px;
+      border: 1px solid #ccc;
+      border-left: none;
+      background-color: #f8f8f8;
+      border-radius: 0 40px 40px 0;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    .search-btn:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* MIC BUTTON */
+    .mic-btn {
+      margin-left: 12px;
+      height: 40px;
+      width: 40px;
+      border-radius: 50%;
+      border: none;
+      background-color: #f2f2f2;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    .mic-btn:hover {
+      background-color: #e5e5e5;
+    }
+
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, 300px);
+      gap: 24px 16px;
+    }
+
+    /* CARD */
+    .video-container {
+      width: 100%;
+      max-width: 360px;
+    }
+
+    /* THUMBNAIL */
+    .thumbnail {
+      margin-top: 24px;
+      width: 100%;
+      display: block;
+      border-radius: 12px;
+    }
+
+    /* INFO ROW */
+    .video-info-grid {
+      display: grid;
+      grid-template-columns: 40px 1fr;
+      column-gap: 12px;
+      margin-top: 12px;
+    }
+
+    /* CHANNEL IMAGE */
+    .profile-picture {
+      width: 100%;
+      border-radius: 50%;
+    }
+
+    /* TEXT */
+    .video-title {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 22px;
+      margin-bottom: 6px;
+    }
+
+    .video-author,
+    .video-stat {
+      font-size: 14px;
+      color: #606060;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="search-container">
+      <input type="text" class="search-input" placeholder="Search" />
+      <button class="search-btn">
+        🔍
+      </button>
+    </div>
+
+    <button class="mic-btn">🎤</button>
+  </div>
+
+  <div class="video-grid">
+
+    <div class="video-container">
+      <img class="thumbnail" src="thumbnails/thumbnail-1.webp">
+
+      <div class="video-info-grid">
+        <img class="profile-picture" src="channel/channel-1.jpeg">
+
+        <div>
+          <p class="video-title">
+            Talking Tech and AI with Google CEO Sundar Pichai!
+          </p>
+          <p class="video-author">Marques Brownlee</p>
+          <p class="video-stat">3.4M views · 2 days ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-container">
+      <img class="thumbnail" src="thumbnails/thumbnail-2.webp">
+
+      <div class="video-info-grid">
+        <img class="profile-picture" src="channel/channel-2.jpeg">
+
+        <div>
+          <p class="video-title">Try Not To Laugh Challenge #9</p>
+          <p class="video-author">Markiplier</p>
+          <p class="video-stat">4.4M views · 11 days ago</p>
+        </div>
+      </div>
+    </div>
+    <div class="video-container">
+      <img class="thumbnail" src="thumbnails/thumbnail-3.webp">
+
+      <div class="video-info-grid">
+        <img class="profile-picture" src="channel/channel-3.jpeg">
+
+        <div>
+          <p class="video-title">Try Not To Laugh Challenge #9</p>
+          <p class="video-author">Markiplier</p>
+          <p class="video-stat">4.4M views · 11 days ago</p>
+        </div>
+      </div>
+    </div>
+    <div class="video-container">
+      <img class="thumbnail" src="thumbnails/thumbnail-4.webp">
+
+      <div class="video-info-grid">
+        <img class="profile-picture" src="channel/channel-4.jpeg">
+
+        <div>
+          <p class="video-title">Try Not To Laugh Challenge #9</p>
+          <p class="video-author">Markiplier</p>
+          <p class="video-stat">4.4M views · 11 days ago</p>
+        </div>
+      </div>
+    </div>
+    <div class="video-container">
+      <img class="thumbnail" src="thumbnails/thumbnail-5.webp">
+
+      <div class="video-info-grid">
+        <img class="profile-picture" src="channel/channel-5.jpeg">
+
+        <div>
+          <p class="video-title">Try Not To Laugh Challenge #9</p>
+          <p class="video-author">Markiplier</p>
+          <p class="video-stat">4.4M views · 11 days ago</p>
+        </div>
+      </div>
+    </div>
+    <div class="video-container">
+      <img class="thumbnail" src="thumbnails/thumbnail-6.webp">
+
+      <div class="video-info-grid">
+        <img class="profile-picture" src="channel/channel-6.jpeg">
+
+        <div>
+          <p class="video-title">Try Not To Laugh Challenge #9</p>
+          <p class="video-author">Markiplier</p>
+          <p class="video-stat">4.4M views · 11 days ago</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+</body>
+
+</html>

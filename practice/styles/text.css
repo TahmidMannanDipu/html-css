@@ -1,0 +1,58 @@
+.text {
+  font-family: Roboto;
+  color: rgb(8, 8, 8);
+  text-align: left;
+  margin-left: 120;
+  margin-right: 120;
+
+
+}
+
+.video-title {
+
+  width: 312px;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 24px;
+  margin-bottom: 8px;
+}
+
+.view-time {
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+  margin-top: 0px;
+  margin-bottom: 24px;
+}
+
+.author-name {
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+  margin-bottom: 24px;
+}
+
+.video-description {
+  width: 312px;
+  font-size: 14px;
+  line-height: 20px;
+  color: rgb(96, 96, 96);
+}
+
+.apple-shop {
+  background-color: rgb(227, 65, 64);
+  color: #ffffff;
+  padding: 18px 24px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 20px;
+  margin-top: 24px;
+
+}
+
+.shop-now {
+  font-weight: normal;
+}
+
+
+.shop-now:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,57 @@
+/* Common styles */
+.btn {
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  margin: 8px;
+  height: 50px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  vertical-align: top;
+  text-align: center;
+}
+
+/* Subscribe Button */
+.subscribe-btn {
+  background-color: rgb(226, 0, 0);
+  color: white;
+  width: 150px;
+  border: none;
+}
+
+.subscribe-btn:hover {
+  background-color: rgb(157, 1, 1);
+}
+
+/* Join Button */
+.join-btn {
+
+  text-align: center;
+  background-color: white;
+  color: rgb(20, 86, 218);
+  width: 100px;
+  border: 1px solid rgb(20, 86, 218);
+}
+
+.join-btn:hover {
+  background-color: rgb(20, 86, 218);
+  color: white;
+}
+
+/* Tweet Button */
+.tweet-btn {
+  background-color: rgb(47, 142, 231);
+  color: white;
+  width: 100px;
+  border: none;
+  border-radius: 40px;
+  font-weight: bold;
+  transition: Box-shadow 0.2s ease-in-out;
+}
+
+.tweet-btn:hover {
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
